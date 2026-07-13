@@ -1,0 +1,7 @@
+build
+out
+demo
+.cache
+.idea
+.vs
+.vscode
